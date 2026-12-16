@@ -5,12 +5,12 @@ const CORE = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/maskable-512.png',
-  './icons/apple-touch-icon.png',
-  './vendor/three.module.min.js',
-  './vendor/peerjs.min.js'
+  './icon-192.png',
+  './icon-512.png',
+  './maskable-512.png',
+  './apple-touch-icon.png',
+  './three.module.min.js',
+  './peerjs.min.js'
 ];
 
 self.addEventListener('install', (event) => {
